@@ -1,0 +1,52 @@
+baseURL = "https://fredxue.github.io/"
+locale = "en-us"
+title = "Xiaoyu Xue"
+theme = "PaperMod"
+hasCJKLanguage = true
+enableRobotsTXT = true
+
+[pagination]
+  pagerSize = 10
+
+[params]
+  env = "production"
+  author = "Xiaoyu Xue"
+  description = "Xiaoyu Xue's blog"
+  defaultTheme = "auto"
+  ShowReadingTime = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = false
+  ShowShareButtons = false
+  ShowToc = false
+  showtoc = false
+
+  [params.homeInfoParams]
+    Title = "Xiaoyu Xue"
+    Content = "Notes on life, health, technology and what I'm learning."
+
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/FredXue"
+
+  [params.assets]
+    favicon = "/images/avatar.png"
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[menu]
+  [[menu.main]]
+    name = "Archive"
+    url = "/archives/"
+    weight = 10
+  [[menu.main]]
+    name = "Tags"
+    url = "/tags/"
+    weight = 20
+  [[menu.main]]
+    name = "Search"
+    url = "/search/"
+    weight = 30
+
+[markup.goldmark.renderer]
+  unsafe = true
